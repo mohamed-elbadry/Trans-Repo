@@ -1,0 +1,414 @@
+
+/*=======================
+      font
+=========================*/
+@font-face {
+    font-family: 'roboto bold';
+    src: url(../fonts/Roboto/static/Roboto-Bold.ttf);
+}
+@font-face {
+    font-family: 'roboto semibold';
+    src: url(../fonts/Roboto/static/Roboto-SemiBold.ttf);
+}
+@font-face {
+    font-family: 'roboto medium';
+    src: url(../fonts/Roboto/static/Roboto-Medium.ttf);
+}
+@font-face {
+    font-family: 'roboto regular';
+    src: url(../fonts/Roboto/static/Roboto-Regular.ttf);
+}
+@font-face {
+    font-family: 'roboto light';
+    src: url(../fonts/Roboto/static/Roboto-Light.ttf);
+}
+@font-face {
+    font-family: 'roboto Extra';
+    src: url(../fonts/Roboto/static/Roboto-ExtraBold.ttf);
+}
+/*poppins*/
+@font-face {
+    font-family: 'poppins medium';
+    src: url(../fonts/Poppins/Poppins-Medium.ttf);
+}
+/*poppins*/
+@font-face {
+    font-family: 'quicksand medium';
+    src: url(../fonts/Quicksand/Quicksand-Medium.ttf);
+}
+/*========================
+        global
+  ========================*/
+:root {
+    --font-bold: 'roboto bold'!important;
+    --font-semibold: 'roboto semibold'!important;
+    --font-medium: 'roboto medium'!important;
+    --font-regular: 'roboto regular'!important;
+    --font-light: 'roboto light'!important;
+    --font-extra: 'roboto Extra'!important;
+    --font-poppins: 'poppins medium'!important;
+    --font-quick: 'quicksand medium'!important;
+    --primary-color: #005C99;
+    --footer-color: #001E4A;
+    --secondary-color: #E5F5FF;
+    --third-color: #FFEDD5;
+   --sub-color:#049404;
+   --span-color: #007ACC;
+   --card-color: #EDF0FA;
+   --ground-color: #fafafa;
+   --blue-gray: #475569;
+   --chose-color:#4A739C;
+   --text-color:#D8D9DF;
+   --ocord-color: #0F172A;
+   --more-color: #4D4D4D;
+   --serv-color: #5C5D60;
+   --tick-color:#4B5A61;
+   --quick-color: #001F33;
+   --login-color: #000F1A;
+   --sign-color: #0D141C;
+   --out-color: #FF0C10;
+    --font-60: 60px;
+    --font-48: 48px;
+    --font-36: 36px;
+    --font-30: 30px;
+    --font-24: 24px;
+    --font-20: 20px;
+    --font-18: 18px;
+    --font-16: 16px;
+    --font-14: 14px;
+    --font-12: 12px;
+    --font-28: 28px
+}
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+.bg-footer {
+  background-color: var(--footer-color) !important;
+}
+.bg-secondary {
+  background-color: var(--secondary-color) !important;
+}
+.bg-third {
+  background-color: var(--third-color) !important;
+}
+.bg-sub {
+  background-color: var(--sub-color) !important;
+}
+.bg-card {
+  background-color: var(--card-color) !important;
+}
+.bg-ground{
+  background-color: var(--ground-color);
+}
+.bg-gray{
+  background-color: var(--blue-gray);
+}
+.bg-ocord{
+  background-color: var(--ocord-color);
+}
+.bg-more{
+  background-color: var(--more-color);
+}
+.bg-serv{
+  background-color: var(--serv-color);
+}
+.bg-tick{
+  background-color: var(--tick-color);
+}
+.bg-quick{
+  background-color: var(--quick-color);
+}
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.text-secondary {
+  color: var(--secondary-color) !important;
+}
+.text-third {
+  color: var(--third-color) !important;
+}
+.text-gray {
+  color: var(--blue-gray) !important;
+}
+.text-sub {
+  color: var(--sub-color) !important;
+}
+.text-span{
+  color: var(--span-color) ;
+}
+.text-card{
+  color: var(--card-color) ;
+}
+.text-chose{
+  color: var(--chose-color) ;
+}
+.text-color {
+  color: var(--text-color);
+}
+.text-ocord{
+  color: var(--ocord-color);
+}
+.text-more{
+  color: var(--more-color);
+}
+.text-serv{
+  color: var(--serv-color);
+}
+.text-tick{
+  color: var(--tick-color);
+}
+.text-quick{
+  color: var(--quick-color);
+}
+.text-login{
+  color: var(--login-color);
+}
+.text-sign{
+  color: var(--sign-color);
+}
+.text-out{
+  color: var(--out-color);
+}
+.border-primary {
+  border-color: var(--primary-color) !important;
+}
+body {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    overflow-x: hidden !important;
+    font-family: var(--font-regular);
+    
+   
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: none;
+    cursor: pointer;
+}
+
+ul {
+    /* list-style: none; */
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin: 0;
+    padding: 0;
+}
+.max-width960{
+  max-width: 960px;
+  width: 100%;
+}
+.max-width716{
+  max-width: 716px;
+  width: 100%;
+}
+.max-width448{
+  max-width: 448px;
+  width: 100%;
+}
+svg:hover {
+    cursor: pointer;
+}
+.hover-white:hover{
+  background-color: var(--primary-color);
+  color: #ffffff !important;
+  transition: all 0.3s ease-in-out;
+}
+.hover-null:hover{
+  background-color: #fefefe !important;
+  color: var(--primary-color) !important;
+  transition: all 0.5s ease-in-out;
+}
+.btn:focus{
+  border: 0;
+}
+input:focus {
+    box-shadow: none !important;
+    outline: none;
+}
+.fw-extra {
+  font-family: var(--font-extra) !important;
+}
+.fw-regular {
+  font-family: var(--font-regular) !important;
+}
+.fw-poppins {
+  font-family: var(--font-poppins) !important;
+}
+.fw-bold {
+  font-family: var(--font-bold) !important;
+}
+.fw-semibold{
+  font-family: var(--font-semibold) !important;
+}
+.fw-light{
+  font-family: var(--font-light) !important;
+}
+.fw-medium{
+  font-family: var(--font-medium) !important;
+}
+.fw-quick{
+  font-family: var(--font-quick) !important;
+}
+.fs-60 {
+    font-size: var(--font-60);
+}
+.fs-48 {
+    font-size: var(--font-48);
+}
+.fs-36 {
+    font-size: var(--font-36);
+}
+.fs-30 {
+    font-size: var(--font-30);
+}
+.fs-24 {
+    font-size: var(--font-24);
+}
+.fs-28 {
+    font-size: var(--font-28);
+}
+.fs-20 {
+    font-size: var(--font-20);
+}
+.fs-18 {
+    font-size: var(--font-18);
+}
+.fs-16 {
+    font-size: var(--font-46);
+}
+.fs-14 {
+    font-size: var(--font-14);
+}
+.fs-12 {
+    font-size: var(--font-12);
+}
+.form-control:focus,
+.form-select:focus{
+    outline: none;
+}
+.w-circle {
+  width: 140px;
+  height: 140px;
+}
+.max-lines {
+   display: -webkit-box;
+  -webkit-line-clamp: 3;       /* Number of lines to show */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.form-control:focus{
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.end-img {
+  inset-inline-end: 10px;
+}
+/*========================
+        navbar
+  ========================*/
+  nav .nav-link {
+    margin-inline-end: 15px;
+  }
+  .navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-toggler {
+  border: none;
+}
+/*=========================
+      landing
+  =======================*/
+  .landing{
+    background-image: linear-gradient(to right, #e5f5ff 50%, #ffffff 100%);
+}
+.img-absolute {
+    inset-inline-start: -100px;
+    bottom: -40px;
+}
+.img-circle {
+    inset-inline-end: -100px;
+    top: -35px;
+}
+.image-cover{
+  top: 30px;
+  right: 30px;
+}
+/*=========================
+         contact
+  =======================*/
+  .contact .image {
+    background: url('../img/landing/map.png');
+    background-position:top center;
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+/*=========================
+         faqs
+  =======================*/
+  .accordion{
+    background: url('../img/icons/faqs.svg');
+    background-position:top center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    padding-block: 30px;
+  }
+  .accordion-button:not(.collapsed){
+    background-color: transparent;
+  }
+  .accordion-button:focus {
+   box-shadow: none;
+}
+/*=========================
+         booking
+  =======================*/
+  .booking{
+     background: url('../img/landing/bokking.png');
+    background-position:top center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-block: 30px;
+  }
+  /*========================
+       responsive
+  ========================*/
+
+@media(max-width:1500px) {
+    :root {
+        --font-60: 50px;
+        --font-48: 38px;
+        --font-36: 30px;
+        --font-30: 25px;
+        --font-24: 22px;
+        --font-20: 18px;
+        --font-18: 16px;
+        --font-16: 14px;
+        --font-14: 12px;
+    }
+}
+@media screen and (max-width:991px) {
+    .navbar-nav .nav-item{
+        padding: 2px 0;
+    }
+    .navbar-nav .nav-link{
+        text-align: right !important;
+    }
+   .text br {
+      display: none;
+}
+}
+
+@media screen and (max-width:576px) {
+  .media-dropdown {
+inset-inline-end: 50% !important;
+transform: translateX(50%) !important;
+  }
+}
